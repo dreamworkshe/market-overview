@@ -6717,16 +6717,16 @@
     "QQQ/SPY Ratio": 0.898,
     "RSP/SPY Ratio": 0.297,
     "HYG/IEF Ratio": 0.8362,
-    "DXY": 104.72,
+    "DXY": 104.39,
     "TLT": 81.51
   },
   {
     "Date": "2026/12/1",
-    "CNN": 34.97,
+    "CNN": 32.46,
     "Net New Highs": -6.63,
     "McClellan Summation": 481.93,
     "VIX": 19.26,
-    "HY OAS": null,
+    "HY OAS": 3.51,
     "Fed Liquidity": null,
     "RRP": 0.57,
     "TGA": null,
@@ -6746,7 +6746,7 @@
     "QQQ/SPY Ratio": 0.9066,
     "RSP/SPY Ratio": 0.2958,
     "HYG/IEF Ratio": 0.8422,
-    "DXY": 104.76,
+    "DXY": 104.72,
     "TLT": 79.88
   }
 ]
