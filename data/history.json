@@ -6739,7 +6739,7 @@
     "NASDAQ": 24800.05,
     "Crypto F&G": 13,
     "10Y-3M Spread": 0.847,
-    "Copper/Gold Ratio": NaN,
+    "Copper/Gold Ratio": 0.0015,
     "HYG/LQD Ratio": 0.7413,
     "XLY/XLP Ratio": 1.3413,
     "KBE/SPY Ratio": 0.0858,
@@ -6775,7 +6775,7 @@
     "QQQ/SPY Ratio": 0.9017,
     "RSP/SPY Ratio": 0.2972,
     "HYG/IEF Ratio": 0.8443,
-    "DXY": 104.94,
+    "DXY": 105.05,
     "TLT": 79.8
   }
 ]
