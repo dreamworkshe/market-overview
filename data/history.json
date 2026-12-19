@@ -7059,14 +7059,14 @@
     "Crypto F&G": 12,
     "10Y-3M Spread": 0.62,
     "Copper/Gold Ratio": 0.0014,
-    "HYG/LQD Ratio": 0.734,
+    "HYG/LQD Ratio": 0.7332,
     "XLY/XLP Ratio": 1.292,
-    "KBE/SPY Ratio": 0.0806,
-    "QQQ/SPY Ratio": 0.9178,
-    "RSP/SPY Ratio": 0.3002,
-    "HYG/IEF Ratio": 0.8288,
+    "KBE/SPY Ratio": 0.0809,
+    "QQQ/SPY Ratio": 0.9208,
+    "RSP/SPY Ratio": 0.3011,
+    "HYG/IEF Ratio": 0.8273,
     "DXY": 106.62,
-    "TLT": 81.64
+    "TLT": 81.31
   },
   {
     "Date": "2026/12/17",
@@ -7088,14 +7088,14 @@
     "Crypto F&G": 12,
     "10Y-3M Spread": 0.691,
     "Copper/Gold Ratio": 0.0014,
-    "HYG/LQD Ratio": 0.7372,
+    "HYG/LQD Ratio": 0.7364,
     "XLY/XLP Ratio": 1.3106,
-    "KBE/SPY Ratio": 0.0792,
-    "QQQ/SPY Ratio": 0.928,
-    "RSP/SPY Ratio": 0.2956,
-    "HYG/IEF Ratio": 0.8365,
+    "KBE/SPY Ratio": 0.0794,
+    "QQQ/SPY Ratio": 0.9311,
+    "RSP/SPY Ratio": 0.2966,
+    "HYG/IEF Ratio": 0.8349,
     "DXY": 106.05,
-    "TLT": 80.58
+    "TLT": 80.25
   },
   {
     "Date": "2026/12/18",
@@ -7123,7 +7123,7 @@
     "QQQ/SPY Ratio": 0.932,
     "RSP/SPY Ratio": 0.2956,
     "HYG/IEF Ratio": 0.8361,
-    "DXY": 106.44,
+    "DXY": 106.29,
     "TLT": 80.34
   }
 ]
