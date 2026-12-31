@@ -7288,7 +7288,7 @@
     "GEX": 4.66,
     "SPX": 7418.97,
     "NASDAQ": 25090.63,
-    "Crypto F&G": 10,
+    "Crypto F&G": 19,
     "10Y-3M Spread": 0.726,
     "Copper/Gold Ratio": 0.0015,
     "HYG/LQD Ratio": 0.7413,
@@ -7317,7 +7317,7 @@
     "GEX": 4.04,
     "SPX": 7393.4,
     "NASDAQ": 24936.33,
-    "Crypto F&G": 10,
+    "Crypto F&G": 19,
     "10Y-3M Spread": 0.739,
     "Copper/Gold Ratio": 0.0015,
     "HYG/LQD Ratio": 0.7422,
@@ -7328,5 +7328,24 @@
     "HYG/IEF Ratio": 0.8428,
     "DXY": 106.81,
     "TLT": 79.45
+  },
+  {
+    "Date": "2026/12/30",
+    "CNN": 44.43,
+    "Net New Highs": -5.16,
+    "McClellan Summation": 740.93,
+    "VIX": 16.82,
+    "HY OAS": null,
+    "Fed Liquidity": null,
+    "RRP": 0.6,
+    "TGA": null,
+    "VIX3M": 19.12,
+    "SKEW": 149.14,
+    "VIX/VIX3M Ratio": 0.8797,
+    "DIX": 43.42,
+    "GEX": 2.55,
+    "SPX": 7331.44,
+    "NASDAQ": 24729.82,
+    "Crypto F&G": 19
   }
 ]
