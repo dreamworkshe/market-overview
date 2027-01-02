@@ -7346,7 +7346,7 @@
     "GEX": 2.55,
     "SPX": 7331.44,
     "NASDAQ": 24729.82,
-    "Crypto F&G": 19
+    "Crypto F&G": 12
   },
   {
     "Date": "2026/12/31",
@@ -7365,6 +7365,25 @@
     "GEX": 0.79,
     "SPX": 7265.61,
     "NASDAQ": 24493.17,
-    "Crypto F&G": 19
+    "Crypto F&G": 12
+  },
+  {
+    "Date": "2027/1/1",
+    "CNN": 40.69,
+    "Net New Highs": null,
+    "McClellan Summation": null,
+    "VIX": 17.69,
+    "HY OAS": null,
+    "Fed Liquidity": null,
+    "RRP": null,
+    "TGA": null,
+    "VIX3M": 19.8,
+    "SKEW": 148.2,
+    "VIX/VIX3M Ratio": 0.8934,
+    "DIX": null,
+    "GEX": null,
+    "SPX": 7265.61,
+    "NASDAQ": 24493.17,
+    "Crypto F&G": 12
   }
 ]
